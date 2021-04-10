@@ -12,8 +12,8 @@ As pessoas que fazem esse projeto acontecer :clap:
 | | Nome de Usuário | N.º de Contribuições
 |:------------- |:-------------|:-----|
 |#1|[HenriqueMorato](https://github.com/HenriqueMorato)|[50](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:HenriqueMorato)
-|#2|[tkusuki](https://github.com/tkusuki)|[10](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:tkusuki)
-|#2|[maugravena](https://github.com/maugravena)|[10](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:maugravena)
+|#2|[tkusuki](https://github.com/tkusuki)|[11](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:tkusuki)
+|#3|[maugravena](https://github.com/maugravena)|[10](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:maugravena)
 |#4|[rohan-techfreak](https://github.com/rohan-techfreak)|[8](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:rohan-techfreak)
 |#4|[oliveira-andre](https://github.com/oliveira-andre)|[8](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:oliveira-andre)
 |#4|[Auralcat](https://github.com/Auralcat)|[8](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:Auralcat)
