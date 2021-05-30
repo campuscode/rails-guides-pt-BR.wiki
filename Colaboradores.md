@@ -64,6 +64,7 @@ As pessoas que fazem esse projeto acontecer :clap:
 |#46|[gustavonnobrega](https://github.com/gustavonnobrega)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:gustavonnobrega)
 |#46|[gkeidel](https://github.com/gkeidel)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:gkeidel)
 |#46|[gionaufal](https://github.com/gionaufal)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:gionaufal)
+|#46|[gabrielmbarboza](https://github.com/gabrielmbarboza)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:gabrielmbarboza)
 |#46|[erikacamposdesign](https://github.com/erikacamposdesign)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:erikacamposdesign)
 |#46|[danielbarroslima](https://github.com/danielbarroslima)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:danielbarroslima)
 |#46|[alemlima](https://github.com/alemlima)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:alemlima)
