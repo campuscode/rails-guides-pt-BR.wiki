@@ -60,6 +60,7 @@ As pessoas que fazem esse projeto acontecer :clap:
 |#46|[lastgabs](https://github.com/lastgabs)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:lastgabs)
 |#46|[juniorivn](https://github.com/juniorivn)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:juniorivn)
 |#46|[joaozeni](https://github.com/joaozeni)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:joaozeni)
+|#46|[isamary10](https://github.com/isamary10)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:isamary10)
 |#46|[gustavothecoder](https://github.com/gustavothecoder)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:gustavothecoder)
 |#46|[gustavonnobrega](https://github.com/gustavonnobrega)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:gustavonnobrega)
 |#46|[gkeidel](https://github.com/gkeidel)|[1](https://github.com/campuscode/rails-guides-pt-BR/pulls?q=is:pr+is:merged+author:gkeidel)
